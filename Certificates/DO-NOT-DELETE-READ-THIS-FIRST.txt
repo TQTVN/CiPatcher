@@ -1,0 +1,22 @@
+The PFX passwords :
+
+Leaf CA :
+HT : password
+NVIDIA : nv1d1aRules
+MSI : 2466
+MediaTek : www.mediatek.com
+NetGear : N3tg3aR!
+Guangzhou Kingteller : Abc123456
+Henan Pushitong : PST_7418953
+12980215 Canada : thia
+IZex : izex1588
+JerominCodyEric : Denzel02
+Nanjing Zhixiao : 1
+Atheros : t-span
+Fujian Liuren : ndasec-2016
+Binzhoushi Yongyu : 440
+Shenzhen Yundian : cs123456
+iPhone Distribution : Jafar Sakkar : 1234
+
+Intermediate CA :
+eMudhra : <empty>
